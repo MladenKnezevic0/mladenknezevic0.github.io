@@ -96,23 +96,31 @@
     head.append(eyebrow, title, side);
     art.append(head);
 
-    if (p.video) {
+    // A project has one video, or a "videos" list (for example V2 and V1 of the same work).
+    const vids = p.videos || (p.video ? [{ video: p.video, poster: p.poster, ratio: p.ratio, silent: p.silent }] : []);
+    vids.forEach((v) => {
+      const name = v.label ? `${p.title} ${v.label}` : p.title;
       const card = el('button', 'media-card card-main');
       card.type = 'button';
-      card.setAttribute('aria-label', `Play ${p.title} video${p.silent ? '' : ' with sound'}`);
+      card.setAttribute('aria-label', `Play ${name} video${v.silent ? '' : ' with sound'}`);
       card.dataset.view = 'video';
-      card.dataset.src = p.video;
-      card.dataset.poster = p.poster || '';
-      card.dataset.cursor = p.silent ? 'Watch' : 'Play with sound';
-      if (p.ratio) card.style.setProperty('--ratio', p.ratio);
-      card.append(makeVideo(p.video, p.poster));
+      card.dataset.src = v.video;
+      card.dataset.poster = v.poster || '';
+      card.dataset.cursor = v.silent ? 'Watch' : 'Play with sound';
+      if (v.ratio) card.style.setProperty('--ratio', v.ratio);
+      card.append(makeVideo(v.video, v.poster));
       card.lastChild.loop = true;
       card.lastChild.dataset.auto = '';
+      if (v.label) {
+        const ver = el('span', 'ver-chip', v.label);
+        ver.setAttribute('aria-hidden', 'true');
+        card.append(ver);
+      }
       const chip = el('span', 'play-chip', 'Play');
       chip.setAttribute('aria-hidden', 'true');
       card.append(chip);
       art.append(card);
-    }
+    });
 
     if (p.photos && p.photos.length) {
       const grid = el('div', 'stills');
@@ -448,8 +456,7 @@
         scrollTrigger: { trigger: art, start: 'top 82%', once: true },
       });
 
-      const main = $('.card-main', art);
-      if (main) {
+      $$('.card-main', art).forEach((main) => {
         gsap.fromTo(main, { clipPath: 'inset(9% 7% 9% 7% round 28px)' }, {
           clipPath: 'inset(0% 0% 0% 0% round 22px)', ease: 'none',
           scrollTrigger: { trigger: main, start: 'top 92%', end: 'top 38%', scrub: 0.5 },
@@ -458,7 +465,7 @@
           scale: 1, ease: 'none',
           scrollTrigger: { trigger: main, start: 'top 92%', end: 'top 25%', scrub: 0.5 },
         });
-      }
+      });
 
       const stills = $$('.still', art);
       gsap.from(stills, {

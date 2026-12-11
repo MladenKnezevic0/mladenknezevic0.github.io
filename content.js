@@ -31,7 +31,7 @@ window.PORTFOLIO = {
   ],
 
   // Words in the moving band between projects.
-  marquee: ["Shops", "Crafting", "Class select", "Quests", "Battle pass", "Matchmaking", "Emote wheel", "Seasonal themes", "Menus", "Motion"],
+  marquee: ["Shops", "Crafting", "Class select", "Quests", "Battle pass", "Matchmaking", "Emote wheel", "Stud style", "Trading", "Seasonal themes", "Menus", "Motion"],
 
   projects: [
     {
@@ -72,19 +72,43 @@ window.PORTFOLIO = {
     {
       title: "Sports Game Menus",
       label: "UI project",
-      description: "A dark red menu system for a competitive sports game: main menu, player builds, a step by step build creator, attributes, matchmaking, daily tasks and a season pass.",
-      tags: ["Main menu", "Build creator", "Matchmaking", "Season pass", "Dark theme"],
-      video: "media/work-07.mp4",
-      poster: "media/work-07-poster.jpg",
+      description: "A dark red menu system for a competitive sports game, in two versions. V2 adds a live season home screen, player banners, a character creator, badges and a full store on top of V1's builds, matchmaking and daily tasks.",
+      tags: ["Main menu", "Build creator", "Season pass", "Store", "Dark theme"],
+      // Two videos: the newest version first. Swap the two lines to show V1 first.
+      videos: [
+        { label: "V2", video: "media/work-08.mp4", poster: "media/work-08-poster.jpg", ratio: 2.382 },
+        { label: "V1", video: "media/work-07.mp4", poster: "media/work-07-poster.jpg" },
+      ],
       colors: ["#b3122e", "#6a1226"],
       photos: [
-        { src: "media/still-sports-main-menu.jpg", alt: "Main menu with five tall cards for play now, my player, training, matchmaking and sports complex", size: "wide" },
-        { src: "media/still-sports-play-now.jpg", alt: "Play now screen with saved player builds and a delete build confirmation", size: "half" },
-        { src: "media/still-sports-build-creator.jpg", alt: "Build creator on the potential step with a stat comparison", size: "half" },
-        { src: "media/still-sports-attributes.jpg", alt: "Attributes screen with stat bars, caps and coin costs", size: "half" },
-        { src: "media/still-sports-matchmaking.jpg", alt: "Matchmaking screen with game mode tabs and a choice of preset characters", size: "half" },
-        { src: "media/still-sports-daily-tasks.jpg", alt: "Daily tasks screen with a coin reward and a list of tasks with progress bars", size: "half" },
-        { src: "media/still-sports-season-pass.jpg", alt: "Season pass screen with free and premium reward tracks", size: "half" },
+        { src: "media/still-sports2-main-menu.jpg", alt: "V2 home screen with a Season 1 is live banner, quick actions, player card and daily challenges", size: "wide" },
+        { src: "media/still-sports2-season-pass.jpg", alt: "V2 season pass at tier 4 of 30 with free and premium reward rows", size: "half" },
+        { src: "media/still-sports2-banners.jpg", alt: "V2 player banners grid with owned, equipped and locked banners", size: "half" },
+        { src: "media/still-sports2-create-player.jpg", alt: "V2 create your player screen with skin tones, hairstyles and hair colours", size: "half" },
+        { src: "media/still-sports2-build-creator.jpg", alt: "V2 build creator with build name, archetype presets and preset stats", size: "half" },
+        { src: "media/still-sports2-badges.jpg", alt: "V2 badges and anomalies step with the Heat Check badge tiers", size: "half" },
+        { src: "media/still-sports2-coin-store.jpg", alt: "V2 store coins tab with five coin packs from 5,000 to 150,000 coins", size: "half" },
+        { src: "media/still-sports-matchmaking.jpg", alt: "V1 matchmaking screen with game mode tabs and a choice of preset characters", size: "half" },
+        { src: "media/still-sports-daily-tasks.jpg", alt: "V1 daily tasks screen with a coin reward and a list of tasks with progress bars", size: "half" },
+      ],
+    },
+    {
+      title: "Stud Style Game UI",
+      label: "UI project",
+      description: "A bright, chunky stud-style interface for a collect-and-steal game: a crate and pass shop, egg index, inventory, base upgrades, daily rewards, a spin wheel, trading and a leaderboard.",
+      tags: ["Stud style", "Shop", "Trading", "Spin wheel", "Daily rewards"],
+      video: "media/work-09.mp4",
+      poster: "media/work-09-poster.jpg",
+      ratio: 2.252,
+      colors: ["#2fb344", "#e8378f"],
+      photos: [
+        { src: "media/still-stud-shop.jpg", alt: "Full screen with side buttons and the shop open on a limited mystery crate", size: "wide" },
+        { src: "media/still-stud-index.jpg", alt: "Index window on the Volcano zone with legendary, mythic and secret eggs", size: "half" },
+        { src: "media/still-stud-inventory.jpg", alt: "Inventory window with equipped eggs and an Angel Wings item panel", size: "half" },
+        { src: "media/still-stud-base-upgrades.jpg", alt: "Base upgrades window with slot, floor and security upgrades", size: "half" },
+        { src: "media/still-stud-daily-rewards.jpg", alt: "Daily rewards window with a four day streak and a Mega Chest on day 7", size: "half" },
+        { src: "media/still-stud-spin-wheel.jpg", alt: "Spin wheel window with a prize list and odds", size: "half" },
+        { src: "media/still-stud-trading.jpg", alt: "Trading window with both players' offers and a ready button", size: "half" },
       ],
     },
     {

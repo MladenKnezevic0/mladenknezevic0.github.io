@@ -107,6 +107,8 @@ img,video{display:block;width:100%}
 .play-chip{position:absolute;left:clamp(10px,1.4vw,20px);bottom:clamp(10px,1.4vw,20px);display:inline-flex;align-items:center;gap:.55em;padding:.6em 1em;border-radius:99px;background:rgba(11,10,15,.72);font-weight:600;font-size:.9rem;backdrop-filter:blur(8px);transition:transform .35s var(--ease),background .25s}
 .play-chip::before{content:"";border-left:.62em solid currentColor;border-block:.4em solid transparent}
 .media-card:hover .play-chip{transform:scale(1.06);background:rgba(11,10,15,.9)}
+.card-main+.card-main{margin-top:clamp(10px,1.4vw,20px)}
+.ver-chip{position:absolute;left:clamp(10px,1.4vw,20px);top:clamp(10px,1.4vw,20px);padding:.45em .95em;border-radius:99px;background:var(--gold);color:var(--ink);font-weight:700;font-size:.85rem;letter-spacing:.02em}
 
 .stills{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(10px,1.4vw,20px);margin-top:clamp(10px,1.4vw,20px);align-items:start;perspective:1200px}
 .s-third{grid-column:span 4}.s-half{grid-column:span 6}.s-wide{grid-column:span 12}.s-a7{grid-column:span 7}.s-a5{grid-column:span 5}
