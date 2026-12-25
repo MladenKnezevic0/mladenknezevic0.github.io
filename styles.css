@@ -53,7 +53,7 @@ main,.foot{max-width:1500px;margin-inline:auto}
 .index{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap);padding:0 var(--gutter)}
 .tile{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:#15131c;transition:transform .2s,border-color .2s}
 .tile:hover{transform:translateY(-4px);border-color:var(--gold)}
-.tile img{aspect-ratio:2;object-fit:cover}
+.tile img{aspect-ratio:2.25;object-fit:cover}
 .tile-info{display:flex;flex-direction:column;padding:.65em .85em .75em}
 .tile-info b{font:700 1rem/1.25 var(--display)}
 .tile-info em{font-style:normal;font-size:.82rem;color:var(--gold)}

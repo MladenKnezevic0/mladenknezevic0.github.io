@@ -34,7 +34,7 @@
     const tile = el('a', 'tile');
     tile.href = `#${id}`;
     const thumb = new Image();
-    thumb.src = (vids[0] && vids[0].poster) || p.photos[0].src;
+    thumb.src = p.cover || (vids[0] && vids[0].poster) || p.photos[0].src;
     thumb.alt = '';
     const info = el('span', 'tile-info');
     info.append(el('b', '', p.title));

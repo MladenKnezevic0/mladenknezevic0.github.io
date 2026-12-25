@@ -4,6 +4,7 @@
    To add new work:
    1. Put your video or image in the "media" folder (videos under 25 MB).
    2. Copy one of the projects below and change the details.
+      "cover" is the picture shown in the overview at the top (leave it out to use the video poster).
       "style" is the small label on the project (Cartoony, Realistic...). Leave it out to hide it.
    3. Upload the site again.
 ------------------------------------------------------------------- */
@@ -65,6 +66,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Anime Tower Defense UI",
+      cover: "media/cover-atd.jpg",
       style: "Cartoony",
       label: "UI project",
       description: "A full revamp of the interface for an anime tower defense game: store with bundles and currency, inventory, unit collection, quests, areas, codes, daily rewards, settings and a battle pass, each in its own colour theme, plus in-match wave and unit panels.",
@@ -84,6 +86,31 @@ window.PORTFOLIO = {
         { src: "media/still-atd-daily.jpg", alt: "Daily rewards with a four day streak and a Day 7 prize" },
         { src: "media/still-atd-settings.jpg", alt: "Settings menu with volume sliders and toggles" },
         { src: "media/still-atd-battlepass.jpg", alt: "Battle pass with free and premium reward tiers" },
+      ],
+    },
+    {
+      title: "Off Track Racing UI",
+      cover: "media/cover-offtrack.jpg",
+      style: "Cartoony",
+      label: "Client project",
+      description: "The interface for Off Track, a party racing game: lobby, season pass, party codes, garage and career stats, plus the race loop with results, track piece picking, car tuning and map voting.",
+      tags: ["Lobby", "Season pass", "Garage", "Race results", "Map vote"],
+      videos: [
+        { label: "Lobby", video: "media/work-14.mp4", poster: "media/work-14-poster.jpg", ratio: 2.252 },
+        { label: "Race", video: "media/work-15.mp4", poster: "media/work-15-poster.jpg", ratio: 2.25 },
+      ],
+      colors: ["#6d3fd1", "#12a5b8"],
+      photos: [
+        { src: "media/still-offtrack-lobby.jpg", alt: "Lobby with the Play button and party, garage and career menus" },
+        { src: "media/still-offtrack-season-pass.jpg", alt: "Season pass with premium and free reward tracks" },
+        { src: "media/still-offtrack-party.jpg", alt: "Party window with a lobby code and a join box" },
+        { src: "media/still-offtrack-garage.jpg", alt: "Garage window for picking car paint" },
+        { src: "media/still-offtrack-career.jpg", alt: "Career overview with race stats and leaderboards button" },
+        { src: "media/still-offtrack-controls.jpg", alt: "Controls tab with input method, steering and camera settings" },
+        { src: "media/still-offtrack-results.jpg", alt: "Race results with finishing times for four racers" },
+        { src: "media/still-offtrack-pick.jpg", alt: "Pick one screen where racers choose a track piece" },
+        { src: "media/still-offtrack-garage-race.jpg", alt: "Four player car tuning screen before a race" },
+        { src: "media/still-offtrack-map-vote.jpg", alt: "Map vote with a circuit preview" },
       ],
     },
     {
@@ -111,6 +138,7 @@ window.PORTFOLIO = {
     },
     {
       title: "MOBA HUD and Item Shop",
+      cover: "media/cover-moba.jpg",
       style: "Realistic",
       label: "UI project",
       description: "An in-match interface for a MOBA: score bar, ability and item bar with tooltips, player stats and a full item shop with filters and build paths.",
@@ -127,6 +155,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Stud Style Game UI",
+      cover: "media/cover-stud.jpg",
       style: "Cartoony",
       label: "UI project",
       description: "A bright, chunky stud-style interface for a collect-and-steal game: a crate and pass shop, egg index, inventory, base upgrades, daily rewards, a spin wheel, trading and a leaderboard.",
@@ -147,6 +176,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Volleyball Game UI",
+      cover: "media/cover-volley.jpg",
       label: "UI project",
       description: "A glossy neon interface for a volleyball game: ability spin with pity and odds, shop with bundles and passes, inventory, settings and an in-match scoreboard with action buttons.",
       tags: ["Ability spin", "Shop", "Inventory", "Scoreboard", "Mobile buttons"],
@@ -164,6 +194,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Emote Wheel",
+      cover: "media/cover-emote.jpg",
       label: "UI project",
       description: "A radial emote menu in a dark, glassy blue style: eight quick-play slots, five pages to flip through and clear hover and selected states.",
       tags: ["Radial menu", "Emotes", "Hover states", "Paging"],
@@ -178,6 +209,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Seasonal Shops",
+      cover: "media/cover-seasonal.jpg",
       style: "Cartoony",
       label: "Client project",
       description: "A shop that changes with the season, with an animated switch from a Halloween storefront to a snow-covered Christmas one.",
